@@ -71,8 +71,16 @@ export default function Home() {
         </section>
         <section id="contact" className="section">
           <div className="wrap contact-panel">
-            <div><p className="section-kicker">07 / Contact</p><h2 className="section-heading">Let&apos;s connect.</h2><p>Explore my code and projects on GitHub.</p></div>
-            <a className="button" href="https://github.com/Boshko2" target="_blank" rel="noopener noreferrer">Visit GitHub <span aria-hidden="true">↗</span></a>
+            <div>
+              <p className="section-kicker">07 / Contact</p>
+              <h2 className="section-heading">Let&apos;s connect.</h2>
+              <p>Have a project in mind or want to say hello? Reach me by email, or connect with me on LinkedIn and GitHub.</p>
+              <div className="contact-links">
+                <a href="https://www.linkedin.com/in/boshko-tarchugovski" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://github.com/Boshko2" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+            <a className="button" href="mailto:btarchugovski@protonmail.com">Email me <span aria-hidden="true">↗</span></a>
           </div>
         </section>
       </main>
