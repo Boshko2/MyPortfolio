@@ -10,14 +10,14 @@ export default function Hero() {
         <span className="portrait-orbit orbit-two" aria-hidden="true">✦</span>
       </div>
       <div className="hero-copy">
-        <p className="eyebrow"><span className="status-dot" /> Engineering student · Builder</p>
+        <p className="eyebrow"><span className="status-dot" /> Front-end developer</p>
         <h1 id="hero-title">Boshko<br /><em>Tarchugovski.</em></h1>
-        <p className="hero-lead">I enjoy programming, understanding how technology works, and turning ideas into useful projects. Welcome to my corner of the internet.</p>
+        <p className="hero-lead">I build responsive web experiences with React, Next.js, and TypeScript. I enjoy solving technical challenges and turning thoughtful ideas into useful interfaces.</p>
         <div className="hero-actions">
-          <a className="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-          <a className="button text-button" href="#about">About me <span aria-hidden="true">↓</span></a>
+          <a className="button primary" href="#work">Explore my projects <span aria-hidden="true">↗</span></a>
+          <a className="button text-button" href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
         </div>
-        <p className="hero-note">North Macedonia · Learning and building</p>
+        <p className="hero-note">Front-end development · Web optimization · Problem solving</p>
       </div>
     </section>
   );

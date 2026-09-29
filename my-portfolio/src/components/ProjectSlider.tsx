@@ -3,9 +3,21 @@
 import { useState } from "react";
 
 const projects = [
-  { number: "01", title: "Project spotlight", description: "Add a project you are proud of, what it does, the tools you used, and a link to its code.", tag: "Featured project" },
-  { number: "02", title: "Another build", description: "A place for a class assignment, personal experiment, or useful tool you have made.", tag: "Learning by doing" },
-  { number: "03", title: "Something in progress", description: "Show what you are learning or building next. Work in progress belongs in a portfolio too.", tag: "Coming soon" },
+  {
+    number: "01", title: "YouthCan", tag: "NGO landing page · HTML, CSS, JavaScript",
+    description: "A responsive landing page for a youth-focused NGO, with an animated hero, testimonial carousel, and team showcase.",
+    detail: "Brainster Academy project",
+  },
+  {
+    number: "02", title: "Safeblink", tag: "Informational portal · Next.js, React, REST API",
+    description: "An educational content portal with categorized cards, authentication, form validation, modal content, and accessible interactions.",
+    detail: "Brainster Academy project",
+  },
+  {
+    number: "03", title: "Enable Good", tag: "ESG platform · Next.js, TypeScript, Bootstrap",
+    description: "A partnership platform with multi-step onboarding, dashboards, search and filtering for organization matching, and a JSON Server backend simulation.",
+    detail: "Brainster Academy project",
+  },
 ];
 
 export default function ProjectSlider() {
@@ -21,10 +33,10 @@ export default function ProjectSlider() {
           <span className="slider-grid" />
         </div>
         <div className="slider-content">
-          <span className="project-label">{project.tag} / {project.number}</span>
+          <span className="project-label">{project.tag}</span>
           <h3>{project.title}</h3>
           <p>{project.description}</p>
-          <span className="slider-placeholder">Project details and link coming soon ↗</span>
+          <span className="slider-placeholder">{project.detail}</span>
         </div>
       </div>
       <div className="slider-controls">
