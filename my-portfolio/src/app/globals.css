@@ -89,3 +89,24 @@ h1 em { color:var(--lime); text-shadow:0 0 35px #3ad8ff55; }
 .portrait-caption { color:#0a2335; background:var(--lime); }
 .portrait-orbit { color:var(--lime); }
 @media(max-width:760px) { .hero { grid-template-columns:1fr; } .portrait-wrap { order:0; } .hero-copy { order:1; } .portrait { width:min(68vw,300px); } }
+
+.slider { margin-top:34px; }
+.slider-card { display:grid; grid-template-columns:1fr 1fr; min-height:360px; border:1px solid var(--line); border-radius:18px; overflow:hidden; background:#10263a; }
+.slider-visual { position:relative; display:grid; place-items:center; min-height:300px; overflow:hidden; background:radial-gradient(circle at 45% 40%,#246481,#0c243d 66%); }
+.slider-visual::before { content:""; position:absolute; width:210px; aspect-ratio:1; border:1px solid #65dfff66; border-radius:50%; box-shadow:0 0 0 35px #41cfff13,0 0 0 70px #41cfff0a; }
+.slider-code { position:relative; z-index:1; font:700 clamp(52px,8vw,110px)/1 "Space Grotesk",sans-serif; letter-spacing:-.09em; color:#c9f5ff; text-shadow:0 0 38px #66e8ff99; }
+.slider-grid { position:absolute; inset:0; opacity:.25; background-image:linear-gradient(#71e1ff55 1px,transparent 1px),linear-gradient(90deg,#71e1ff55 1px,transparent 1px); background-size:36px 36px; }
+.slider-content { padding:clamp(30px,5vw,65px); display:flex; flex-direction:column; justify-content:center; }
+.slider-content .project-label { margin-bottom:23px; }
+.slider-content h3 { font-size:clamp(28px,3vw,43px); letter-spacing:-.05em; margin-bottom:17px; }
+.slider-content p { color:var(--muted); line-height:1.8; }
+.slider-placeholder { color:var(--lime); font-weight:700; font-size:13px; margin-top:25px; }
+.slider-controls,.slider-arrows,.slider-dots { display:flex; align-items:center; }
+.slider-controls { justify-content:space-between; gap:20px; margin-top:20px; }
+.slider-arrows { gap:14px; color:var(--muted); font-size:13px; font-weight:700; }
+.slider-arrows button { width:42px; height:42px; border:1px solid var(--line); border-radius:50%; background:#10263a; color:var(--ink); font-size:20px; cursor:pointer; }
+.slider-arrows button:hover { border-color:var(--lime); color:var(--lime); }
+.slider-dots { gap:10px; }
+.slider-dot { width:10px; height:10px; padding:0; border:0; border-radius:99px; background:#426177; cursor:pointer; }
+.slider-dot.active { width:29px; background:var(--lime); }
+@media(max-width:760px) { .slider-card { grid-template-columns:1fr; } .slider-visual { min-height:240px; } }
