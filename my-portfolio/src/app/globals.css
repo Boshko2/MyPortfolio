@@ -1,3 +1,74 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root { color-scheme: light; --ink:#17211e; --muted:#5d6a64; --cream:#f6f5ef; --green:#164b3b; --lime:#dcf087; --line:#dce2d9; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family:"DM Sans",Arial,sans-serif; }
+a { color:inherit; }
+button,a { -webkit-tap-highlight-color:transparent; }
+:focus-visible { outline:3px solid #98ba4a; outline-offset:4px; }
+.wrap { width:min(1120px,calc(100% - 48px)); margin-inline:auto; }
+.site-header { position:sticky; top:0; z-index:10; background:rgba(246,245,239,.92); backdrop-filter:blur(14px); border-bottom:1px solid var(--line); }
+.header-inner { min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.brand { font-family:"Space Grotesk",sans-serif; font-size:27px; font-weight:700; letter-spacing:-.08em; text-decoration:none; }
+.brand-dot { color:#80a432; }
+nav { display:flex; gap:clamp(14px,3vw,34px); }
+nav a { text-decoration:none; color:#46534c; font-size:14px; font-weight:700; transition:color .2s; }
+nav a:hover { color:#4b8124; }
+.hero { min-height:650px; padding-block:90px 100px; display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:70px; }
+.eyebrow,.section-kicker { color:#4c773b; text-transform:uppercase; letter-spacing:.17em; font-size:12px; font-weight:700; }
+.eyebrow { display:flex; align-items:center; gap:10px; margin:0 0 25px; }
+.status-dot { width:9px; height:9px; border-radius:50%; background:#8fb54d; box-shadow:0 0 0 5px #e5edcf; }
+h1,h2,h3,p { margin-top:0; }
+h1,h2,h3 { font-family:"Space Grotesk",sans-serif; }
+h1 { font-size:clamp(50px,6.1vw,86px); line-height:1.04; letter-spacing:-.075em; margin-bottom:28px; }
+h1 em { color:var(--green); font-style:normal; }
+.hero-lead { max-width:570px; font-size:18px; line-height:1.8; color:var(--muted); }
+.hero-actions { display:flex; gap:16px; flex-wrap:wrap; align-items:center; margin:33px 0 35px; }
+.button { display:inline-flex; align-items:center; justify-content:center; gap:23px; min-height:52px; padding:0 22px; border-radius:8px; font-size:14px; font-weight:700; text-decoration:none; transition:transform .2s,background .2s; }
+.button:hover { transform:translateY(-3px); }
+.primary { color:white; background:var(--green); }
+.primary:hover { background:#27654e; }
+.text-button { padding-inline:6px; }
+.hero-note { color:#77837b; font-size:13px; margin:0; }
+.portrait-wrap { position:relative; display:grid; place-items:center; }
+.portrait { width:min(100%,410px); aspect-ratio:4/4.5; border-radius:48% 48% 16px 16px; border:12px solid #e6eadd; background:radial-gradient(circle at 70% 23%,#d7eaa0,transparent 35%),linear-gradient(145deg,#c4d9bd,#759a87); display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:22px 23px 0 #dce8c9; }
+.portrait-initials { font:700 clamp(95px,13vw,160px)/1 "Space Grotesk",sans-serif; letter-spacing:-.12em; color:#f6f5ef; margin-right:.12em; }
+.portrait-caption { font-size:11px; font-weight:700; letter-spacing:.22em; color:#254f3d; background:#e7efca; border-radius:99px; padding:10px 15px; }
+.portrait-orbit { position:absolute; color:#8fb34b; font-size:42px; }
+.orbit-one { top:4%; right:-4%; } .orbit-two { bottom:2%; left:-5%; font-size:28px; }
+.section { padding-block:90px; scroll-margin-top:80px; }
+.section-heading { font-size:clamp(36px,4vw,58px); letter-spacing:-.055em; line-height:1.1; margin:12px 0 23px; }
+.section-intro { color:var(--muted); line-height:1.8; max-width:640px; }
+.section-alt { background:#ecf0e7; }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px; }
+.card { border:1px solid var(--line); background:#fffefa; border-radius:14px; padding:28px; }
+.card-icon { width:44px; height:44px; border-radius:11px; display:grid; place-items:center; background:#e3eccf; color:var(--green); font-size:23px; margin-bottom:26px; }
+.card h3 { font-size:21px; letter-spacing:-.035em; margin-bottom:12px; }
+.card p { color:var(--muted); line-height:1.7; font-size:15px; margin:0; }
+.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:75px; align-items:start; }
+.about-copy { color:var(--muted); font-size:17px; line-height:1.85; }
+.chips { display:flex; flex-wrap:wrap; gap:9px; margin-top:28px; }
+.chip { border:1px solid #ccd8c3; background:#f7f9f1; color:#355540; padding:9px 13px; border-radius:100px; font-size:13px; font-weight:700; }
+.project-card { display:flex; flex-direction:column; min-height:240px; }
+.project-label { font-size:11px; letter-spacing:.15em; text-transform:uppercase; color:#638045; font-weight:700; margin-bottom:32px; }
+.project-card h3 { margin-top:auto; }
+.contact-panel { border-radius:18px; background:var(--green); color:white; padding:clamp(32px,6vw,70px); display:flex; align-items:end; justify-content:space-between; gap:30px; }
+.contact-panel .section-kicker { color:var(--lime); }
+.contact-panel .section-heading { max-width:650px; }
+.contact-panel p { color:#c7d9cb; max-width:570px; line-height:1.7; }
+.contact-panel .button { color:var(--green); background:var(--lime); white-space:nowrap; }
+footer { border-top:1px solid var(--line); padding:27px 0; color:#68766d; font-size:13px; }
+.footer-inner { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+@media(max-width:760px) {
+ .wrap { width:min(100% - 36px,1120px); }
+ .header-inner { min-height:68px; }
+ nav { gap:13px; overflow:auto; } nav a { font-size:12px; white-space:nowrap; }
+ .hero { grid-template-columns:1fr; padding-block:60px 75px; gap:52px; }
+ .portrait { width:min(88%,360px); }
+ .about-grid,.cards { grid-template-columns:1fr; gap:16px; }
+ .section { padding-block:65px; }
+ .contact-panel { flex-direction:column; align-items:start; }
+}
+@media(max-width:430px) { nav a { font-size:11px; } .brand { font-size:22px; } .header-inner { gap:12px; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
